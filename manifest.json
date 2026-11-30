@@ -1,7 +1,7 @@
 {
-  "version": "2.12.0",
+  "version": "2.12.1",
   "released": "2026-11-30",
-  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.0/jarvis_update.zip",
-  "notes": "v2.12.0: Required registered email login gate, single-PC hardware lock, and live cloud tier sync.",
-  "sha256": "fd9aacab6cdb984ceebb1d1b69331003d243963f44e040ac33fdca0c44df5b6d"
+  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.1/jarvis_update.zip",
+  "notes": "v2.12.1: Cloud desktop sign-in & single-PC hardware lock.",
+  "sha256": "4245ee94a7160169a3d85506e0499ce4a862ef9fed3580ebed59721ddfc1e0e9"
 }
