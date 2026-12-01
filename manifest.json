@@ -1,7 +1,7 @@
 {
-  "version": "2.12.2",
+  "version": "2.12.3",
   "released": "2026-12-01",
-  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.2/jarvis_update.zip",
-  "notes": "v2.12.2: Automated protected OTA release.",
-  "sha256": "6c8626218cdada4b7588f7d386e236d02ed3a6e7184d79a16143a3f76b586636"
+  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.3/jarvis_update.zip",
+  "notes": "v2.12.3: Fix WP-1..WP-6 (instant splash, auto OTA, jarvis.ico, non-blocking sign-in, account isolation)",
+  "sha256": "b3faa949fe5b6f30f23314179b321752366d0ef52ea6e26ad9e190e7d9165bdf"
 }
