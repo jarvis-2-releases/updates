@@ -1,7 +1,7 @@
 {
-  "version": "2.12.11",
+  "version": "2.12.12",
   "released": "2026-12-02",
-  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.11/jarvis_update.zip",
-  "notes": "v2.12.11: Automated protected OTA release.",
-  "sha256": "363a1826c65e4e669cc8a5fca5d456e3236fcc82107e53d1cd4e90d5b6c4c130"
+  "package_url": "https://github.com/jarvis-2-releases/updates/releases/download/v2.12.12/jarvis_update.zip",
+  "notes": "v2.12.12: Automated protected OTA release.",
+  "sha256": "bf055f1eac9a267d53f09247a905ab96c41e151409f129290d4365cd5553dd60"
 }
